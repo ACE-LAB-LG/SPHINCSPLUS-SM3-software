@@ -1,0 +1,10 @@
+*.o
+*.exe
+/kat_test
+*.rsp
+*.rsp.*
+*.req
+*.log
+/kat-output/
+__pycache__/
+.vscode/
