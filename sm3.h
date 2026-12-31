@@ -1,5 +1,4 @@
 // SPDX-License-Identifier: BSD-3-Clause
-// SM3 adaptation: Copyright (c) 2026, Gang Liang, ACE-LAB, Shanghai University
 
 //  sm3_api.h
 //  SM3 Hash Function API (GB/T 32905-2016)
