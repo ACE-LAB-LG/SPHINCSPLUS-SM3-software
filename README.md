@@ -1,7 +1,5 @@
 # SPHINCS+-SM3: C Reference Implementation
 
-**SM3 adaptation and validation:** Gang Liang, ACE-LAB, Shanghai University
-
 Software reference v1.0.1 | [Validation record](cross_check.md)
 
 This package contains the C reference implementation of key generation,
