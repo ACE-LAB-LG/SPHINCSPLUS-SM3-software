@@ -1,5 +1,4 @@
 // SPDX-License-Identifier: BSD-3-Clause
-// SM3 adaptation: Copyright (c) 2026, Gang Liang, ACE-LAB, Shanghai University
 
 //  slh_sm3.c
 //  Markku-Juhani O. Saarinen <mjos@iki.fi>.  See LICENSE.
