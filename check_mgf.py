@@ -1,5 +1,4 @@
 # SPDX-License-Identifier: BSD-3-Clause
-# Validation: Copyright (c) 2026, Gang Liang, ACE-LAB, Shanghai University
 
 """Run with python check_mgf.py [path-to-gcc]."""
 import hashlib
