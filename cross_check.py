@@ -1,5 +1,4 @@
 # SPDX-License-Identifier: BSD-3-Clause
-# Validation: Copyright (c) 2026, Gang Liang, ACE-LAB, Shanghai University
 
 """Independent SM3 internal-message test oracle. Test seeds only, never for real keys."""
 import ctypes as ct
